@@ -1,7 +1,7 @@
 # Photo Organizer
 
 ## How to Run
-This program is written in Pyhton 3. Run the file photomgr.py to start the program.
+This program is written in Python 3. Run the file photomgr.py to start the program.
 
 ## Packages Used
 exifread
