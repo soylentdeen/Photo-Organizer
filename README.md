@@ -8,10 +8,22 @@ exifread
 
 Pillow
 
+## Supported Files
+|Type  | Extensions | Where the date comes from |
+|------|------------|---------------------------|
+|Photos| jpg, jpeg, heic, png | EXIF/XMP data |
+|Videos| mp4, mov, m4v, 3gp, 3g2 | Date stored in the video, or the file name |
+|Videos| avi, mkv, webm, mts, m2ts, wmv, mpg, mpeg | File name only |
+
+File names must contain a full date and time, such as ```VID_20230113_211823.mp4```.
+If a video's stored date and file name are less than a day apart, the file name is used,
+because many phones store the end of the recording instead of the start.
+The date that iPhones store is always used as it is.
+
 ## Key Features
 - Filter out photos by any EXIF key
-- Rename photos with custom format
-- Move photos into a organized folder structure
+- Rename photos and videos with custom format
+- Move photos and videos into a organized folder structure
 
 ## Image Name Format
 |Keyword | Explanation         | Example |
